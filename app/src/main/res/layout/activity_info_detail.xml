@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/advisor_detail_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/Maroon"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/Gray"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Title/Name TextView (maps to titleTextView in Java) -->
+            <TextView
+                android:id="@+id/title_text_view"
+                android:layout_width="match_parent"
+                android:background="@color/Maroon"
+                android:textAlignment="center"
+                android:layout_height="wrap_content"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginBottom="8dp"
+                tools:text="Information Title" />
+
+            <!-- Detail/Answer TextView (maps to detailTextView in Java) -->
+            <TextView
+                android:id="@+id/detail_text_view"
+                android:textColor="@color/white"
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:layout_marginBottom="24dp"
+                tools:text="This is the main body of information or the description of the staff member's role." />
+
+            <!-- Email Label (maps to emailLabelTextView in Java) -->
+            <TextView
+                android:id="@+id/email_label_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/Maroon"
+                android:text="Email:"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                />
+
+            <!-- Email Value (maps to emailTextView in Java) -->
+            <TextView
+                android:id="@+id/email_text_view"
+                android:textColor="@color/white"
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white"
+                android:textSize="22sp"
+                android:autoLink="email"
+                android:paddingBottom="16dp"
+                tools:text="contact.email@example.edu" />
+
+            <!-- Phone Label (maps to phoneLabelTextView in Java) -->
+            <TextView
+                android:id="@+id/phone_label_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/Maroon"
+                android:text="Phone:"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textColor="@color/white"
+                />
+
+            <!-- Phone Value (maps to phoneTextView in Java) -->
+            <TextView
+                android:id="@+id/phone_text_view"
+                android:layout_width="match_parent"
+                android:background="@color/white"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:autoLink="phone"
+                android:paddingBottom="16dp"
+                tools:text="903-555-1234" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

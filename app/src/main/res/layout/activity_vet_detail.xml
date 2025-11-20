@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/advisor_detail_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/Maroon"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/Gray"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/vet_title_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/Maroon"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:textAlignment="center"
+                android:layout_marginBottom="8dp"
+                tools:text="Information Title" />
+
+            <!-- Detail -->
+            <TextView
+                android:id="@+id/vet_detail_text_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:layout_marginBottom="24dp"
+                tools:text="This is the main body of information..." />
+
+            <!-- Email Label -->
+            <TextView
+                android:id="@+id/email_label_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email:"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:background="@color/Maroon"
+                android:textColor="@color/white" />
+
+            <!-- Email Value -->
+            <TextView
+                android:id="@+id/email_text_view"
+                android:background="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="19sp"
+                android:textColor="@color/white"
+                android:autoLink="email"
+                android:paddingBottom="16dp"
+                tools:text="example@school.edu" />
+
+            <!-- Phone Label -->
+            <TextView
+                android:id="@+id/phone_label_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/Maroon"
+                android:text="Phone:"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textColor="@color/white" />
+
+            <!-- Phone Value -->
+            <TextView
+                android:id="@+id/phone_text_view"
+                android:background="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="19sp"
+                android:autoLink="phone"
+                android:paddingBottom="16dp"
+                tools:text="903-555-1234" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

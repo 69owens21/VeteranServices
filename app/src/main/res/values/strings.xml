@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TAMUT_APP</string>
+
+    <string name="mission"><u>Mission</u></string>
+    <string name="vet_services"><i>Welcome Home! You have served your country, now let us serve you. Whether you are Active Duty, Reserve, National Guard, a Veteran, or a family member, we thank you for your service to our nation and promise to make your experience at Texas A&amp;M University-Texarkana a rewarding one.
+
+Our Veteran Services Staff is prepared to help you achieve your academic goals as well as facilitate your transition from military to civilian life. Earning a coveted degree from Texas A&amp;M University-Texarkana will prove to be a valuable asset in securing civilian employment.
+
+The Veteran Services Center serves as your One Stop Shop for coordination of all your academic activities, progress, and needs. The office is staffed by two full-time employees trained as a VA School Certifying Official and will help you connect with any services required on campus. The center is also staffed by VA Work Study students who are trained to help you interface with all the services on campus.
+
+If you would like us to explore your eligibility for any Department of Veterans Affairs (VA) Education benefits, State of Texas Veterans Education benefits, or DOD Tuition Assistance, please fill out our Benefit Eligibility Questionnaire at the following link, so we may assist you and learn more about your military affiliation.
+
+Enrollment is certified by the appropriate agency upon request of the student. Any student enrolled at A&amp;M-Texarkana who is eligible for VA Educational Benefits, State of Texas military benefits, or DOD Tuition Assistance should notify us when he or she wishes to be certified using the Request for Certification form.</i></string>
+    <string name="mission_text"><i> We will maximize the success of our military community students through communication, resources, and programs designed specifically for this distinguished population. We believe in creating a supportive atmosphere aimed at fostering personal growth, community building, and inspiration to succeed. Our goal is to fully prepare our students with the knowledge, skills and confidence needed to achieve their life ambitions.</i></string>
+
+    <string name="robert"><i>The Veterans Services center serves as your one stop shop for coordination of all your academic activities, progress, and needs. The office is staffed by a full-time employee trained as a VA School Certifying Official and will help you connect with any services required on campus. The center is also staffed by VA Work Study students who are trained to help you interface with all the services on campus.</i></string>
+
+
+    <string name="details">Details</string>
+    <string name="tamut_title">TAMUT - Eagles</string>
+    <string name="profile_top">Student Profile</string>
+    <string name="name">Name</string>
+    <string name="save">Save</string>
+    <string name="welcome_eagle">Welcome Eagle!</string>
+    <string name="welcome_back">Welcome back!</string>
+    <string name="welcome_back_placeholder">Welcome back, %s!</string>
+    <string name="eagle_logo">Eagle Logo</string>
+    <string name="calendar">Calendar</string>
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="Vet">Veteran Services</string>
+    <string name="tamut_vett">Veteran Services\n</string>
+    <string name="content_description_logo">Eagle Logo</string>
+
+    <string name="header_veteran_forms">Veteran Forms</string>
+    <string name="instruction_click_form">Click any button below to open the corresponding form:</string>
+    <string name="button_visit">Visit</string>
+    <string name="form1">1. Request For Certification</string>
+    <string name="form2">2. First Semester Checklist</string>
+    <string name="form3">3. Hazlewood Checklist</string>
+    <string name="form4">4. Veteran Statement</string>
+    <string name="form5">5. Hazlewood Initial Application</string>
+    <string name="form6">6. Hazlewood Continuation</string>
+    <string name="form7">7. Hazlewood Revocation</string>
+    <string name="form8">8. VA Form 22-8691 Work Study</string>
+    <string name="form9">9. Veteran Services Misc Upload</string>
+    <string name="form10">10. Benefit Eligibility Questionnaire</string>
+
+    <string name="advisor_label">Q</string>
+    <string name="advisor_hint">Advisor</string>
+    <string name="answer_label">A</string>
+    <string name="answer_hint">Answer</string>
+    <string name="show_answer">Show Answer</string>
+    <string name="hide_answer">Hide Answer</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="add">Add</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="update">Update</string>
+    <string name="save_advisor">Save Advisor</string>
+    <string name="add_subject">Add Subject</string>
+    <string name="advisor_deleted">Advisor deleted.</string>
+    <string name="advisor_added">Advisor added.</string>
+    <string name="advisor_updated">Advisor updated.</string>
+    <string name="create">Create</string>
+    <string name="subject">New subject?</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit_advisor">Edit Advisor</string>
+    <string name="add_advisor">Add Advisor</string>
+    <string name="no_advisors">No advisors exist for this subject.</string>
+    <string name="subject_exists">The subject "%1$s" already exists.</string>
+    <string name="advisor_number">%1$s (%2$d of %3$d)</string>
+    <string name="import_advisors">Import</string>
+    <string name="select_subject">Select a subject:</string>
+    <string name="undo">Undo</string>
+    <string name="a_m_s_veteran_services"><![CDATA[A&M\'s Veteran Services]]></string>
+
+    <string-array name="bands">
+        <item>The Beatles</item>
+        <item>Nirvana</item>
+        <item>U2</item>
+        <item>RKS</item>
+    </string-array>
+    <string-array name="descriptions">
+        <item>An English rock band that formed in Liverpool in 1960.</item>
+        <item>An American rock band that formed in Washington in 1987.</item>
+        <item>An Irish rock band from Dublin that formed in 1976.</item>
+        <item>the best band ever</item>
+    </string-array>
+</resources>

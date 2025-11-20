@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HomeFragment"
+    android:background="@color/Gray">
+
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/Maroon"
+        android:text="Veteran Services"
+        android:textColor="@color/white"
+        android:textAllCaps="true"
+        android:textStyle="bold"
+        android:textSize="29sp"
+        android:gravity="center"
+        android:paddingVertical="10dp" />
+
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/eagle_logo"
+        android:scaleType="fitCenter"
+        android:padding="5dp"
+        android:layout_marginTop="-340dp"
+        android:layout_gravity="start|center_vertical" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/Maroon"
+        android:layout_marginTop="60dp"
+        android:text="Hours of Operation | Monday - Friday 8AM - 5PM"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/Maroon"
+        android:layout_marginTop="90dp"
+        android:text="1st Floor Building of Academic and Student Services"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/mission"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:textSize="22sp"
+        android:textColor="@color/white"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="126dp"
+        android:textAlignment="center"
+        android:background="@color/Maroon"/>
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:src="@drawable/vet_back"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="150dp"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/mission_text"
+        android:textStyle="normal"
+        android:textSize="14sp"
+        android:textColor="@color/white"
+        android:layout_marginTop="158dp"
+        android:layout_gravity="center_horizontal"
+
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="National Crisis Hotline for Veterans"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:textSize="20sp"
+        android:textColor="@color/white"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="280dp"
+        android:textAlignment="center"
+        android:background="@color/Maroon"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1-800-273-TALK (8255) | Press 1"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:textSize="20sp"
+        android:textColor="@color/Maroon"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="305dp"
+        android:textAlignment="center"
+        android:background="@color/white"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/a_m_s_veteran_services"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:textSize="20sp"
+        android:textColor="@color/white"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="345dp"
+        android:textAlignment="center"
+        android:background="@color/Maroon"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/vet_services"
+        android:textStyle="normal"
+        android:textAllCaps="false"
+        android:textSize="13sp"
+        android:textColor="@color/white"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="370dp"
+        android:textAlignment="center"
+        android:background="@color/Gray"/>
+
+</FrameLayout>

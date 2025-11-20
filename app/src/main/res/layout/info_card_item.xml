@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/vet_card_view"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground"
+    card_view:cardCornerRadius="5dp"
+    card_view:cardUseCompatPadding="true"
+    card_view:cardBackgroundColor="@color/Gray"> <TextView
+    android:id="@+id/vet_title_text_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"  android:textColor="@android:color/white"        android:textStyle="bold"
+    android:padding="10dp"
+    android:layout_gravity="center_vertical"
+    android:gravity="center_vertical"
+    android:text="Vet Subject Placeholder" />
+</androidx.cardview.widget.CardView>

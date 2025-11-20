@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home"> <!-- Sets Home as the default screen when the app starts -->
+
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.zybooks.veteranservices.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/nav_contacts"
+        android:name="com.zybooks.veteranservices.ContactsFragment"
+        android:label="Contacts" />
+    <fragment
+        android:id="@+id/nav_Forms"
+        android:name="com.zybooks.veteranservices.FormsFragment"
+        android:label="Forms" />
+    <fragment
+        android:id="@+id/nav_info"
+        android:name="com.zybooks.veteranservices.InformationFragment"
+        android:label="Information" />
+
+    <fragment
+        android:id="@+id/nav_help"
+        android:name="com.zybooks.veteranservices.HelpFragment"
+        android:label="Help" />
+
+
+
+
+</navigation>
